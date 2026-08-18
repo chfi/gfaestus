@@ -3,6 +3,7 @@ name = "gfaestus"
 version = "0.0.1"
 authors = ["christian <christian@chfi.se>"]
 edition = "2018"
+resolver = "2"
 license = "MIT"
 repository = "https://github.com/chfi/gfaestus"
 readme = "README.md"
